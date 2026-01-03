@@ -1,0 +1,4 @@
+grpcio==1.57.0
+util==0.1
+psycopg2-binary==2.9.7
+pymilvus==2.3.0
